@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Rheisyadinda Jonaya Putri</title>
+    <link rel="stylesheet" href="per3pemweb.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#education">Pendidikan</a></li>
+            <li><a href="#hobby">Hobi</a></li>
+            <li><a href="#contact">Kontak</a></li>
+            <li><a href="#todo">Todo List</a></li>
+        </ul>
+
+        <button id="theme-toggle" class="theme-btn">
+            🌙
+        </button>
+    </nav>
+
+    <main class="container">
+
+        <!-- Hero -->
+        <section id="hero" class="hero">
+            <img src="ecutlucu1.jpeg" alt="Foto Profil" class="profile-img">
+
+            <div class="hero-content">
+                <h1>Rheisyadinda Jonaya Putri</h1>
+                <p>Mahasiswa Teknik Informatika Universitas Islam Riau</p>
+
+                
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="card">
+            <h2>Tentang Saya</h2>
+
+            <p>
+                Saya adalah mahasiswa Teknik Informatika Universitas Islam Riau
+                Saya senang mempelajari hal baru dan terus mengembangkan kemampuan
+                di bidang teknologi informasi. Saya suka makan sushi dan ayam. saya 
+                suka minum es coklat dan teh tarik, rasanya enak sekaliii.
+            </p>
+        </section>
+
+        <!-- Pendidikan -->
+        <section id="education" class="card">
+            <h2>Riwayat Pendidikan</h2>
+
+            <table class="edu-table">
+                <thead>
+                    <tr>
+                        <th>Tahun</th>
+                        <th>Institusi</th>
+                        <th>Jurusan</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>2024 - Sekarang</td>
+                        <td>Universitas Islam Riau</td>
+                        <td>Teknik Informatika</td>
+                    </tr>
+
+                    <tr>
+                        <td>2021 - 2024</td>
+                        <td>SMA Negeri Bernas Binsus</td>
+                        <td>IPA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Hobi -->
+        <section id="hobby" class="card">
+            <h2>Hobi & Minat</h2>
+
+            <div class="hobby-grid">
+                <div class="hobby-item">💃 Menari</div>
+                <div class="hobby-item">💻 Coding</div>
+                <div class="hobby-item">🎵 Mendengarkan Musik</div>
+                <div class="hobby-item">🎬 Menonton Film</div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="card">
+            <h2>Hubungi Saya</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Nama Lengkap" required>
+
+                <input type="email" placeholder="Email" required>
+
+                <textarea rows="5" placeholder="Tulis pesan..." required></textarea>
+
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+
+        <!-- Todo -->
+        <section id="todo" class="todo-card">
+            <h2>To Do List</h2>
+
+            <div class="stats">
+                <span id="total-task">Total: 0</span>
+                <span id="completed-task">Selesai: 0</span>
+            </div>
+
+            <div class="todo-input-group">
+                <input
+                    type="text"
+                    id="todo-input"
+                    placeholder="Tambahkan tugas baru..."
+                >
+
+                <button id="add-btn">
+                    Tambah
+                </button>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all">
+                    Semua
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    Belum Selesai
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Selesai
+                </button>
+
+                <button id="clear-btn">
+                    Hapus Semua
+                </button>
+            </div>
+
+            <ul id="todo-list"></ul>
+        </section>
+
+    </main>
+
+    <button id="scrollTopBtn">
+        ⬆
+    </button>
+
+    <footer>
+        <p>
+            © 2025 Rheisyadinda Jonaya Putri | Teknik Informatika UIR
+        </p>
+    </footer>
+
+    <script src="per2,3script.js"></script>
+</body>
+</html>
